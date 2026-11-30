@@ -4,7 +4,14 @@ You are a lone ship traveling through a strait somewhere in the world after your
 #### Controls are as follows
 A and D to move port and starboard, space to fire the CIWS, and E to fire harpoon missiles. Remember, only a missile can take down a boat, and only a CIWS can take down an attack drone. 
 
+##### Picture of gameplay
+<img width="806" height="512" alt="Screenshot 2026-11-27 123444" src="https://github.com/user-attachments/assets/a35ab618-3ca9-41a0-bfc0-528e4db6336a" />
 
+#### To play just 
+1.Clone the repo
+2. install pygame
+3. open and run the_strait.py
+4. kill everything!
 
 #### Features of the game are!
 1. keyboard controls
